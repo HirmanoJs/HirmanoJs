@@ -1,0 +1,22 @@
+{
+  "username": "HirmanoJs",
+  "name": "HIRMANO",
+  "role": "Full stack developer",
+  "since": "on the graph since May 2026",
+  "about": [
+    { "message": "full stack developer, front to back", "tag": "now" },
+    { "message": "web apps with Next.js, React and TypeScript", "tag": "frontend" },
+    { "message": "bots and APIs with Node.js, discord.js and Express", "tag": "backend" },
+    { "message": "databases with Prisma, MongoDB and MySQL", "tag": "data" },
+    { "message": "repos stay private, the squares don't", "tag": "always" },
+    { "message": "init: first contributions on GitHub", "tag": "May 2026" }
+  ],
+  "stack": [
+    ["TypeScript", "siTypescript"], ["JavaScript", "siJavascript"], ["HTML5", "siHtml5"], ["React", "siReact"],
+    ["Next.js", "siNextdotjs"], ["Tailwind", "siTailwindcss"], ["Three.js", "siThreedotjs"], ["Motion", "siFramer"],
+    ["Node.js", "siNodedotjs"], ["Express", "siExpress"], ["discord.js", "siDiscorddotjs"], ["Prisma", "siPrisma"],
+    ["MongoDB", "siMongodb"], ["MySQL", "siMysql"], ["Git", "siGit"], ["Actions", "siGithubactions"]
+  ],
+  "languages": [["JavaScript", 50], ["TypeScript", 43], ["HTML", 7]],
+  "discord": "https://discord.com/users/339766199497916416"
+}
